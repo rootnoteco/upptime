@@ -1,7 +1,7 @@
 url: https://prod.api.rootnote.co/api/healthcheck
 status: up
 code: 200
-responseTime: 105
-lastUpdated: 2026-11-27T23:09:10.716Z
+responseTime: 154
+lastUpdated: 2026-11-28T23:09:00.881Z
 startTime: 2026-01-15T20:49:46.518Z
 generator: Upptime <https://github.com/upptime/upptime>
