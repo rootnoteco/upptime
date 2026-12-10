@@ -6,21 +6,20 @@
     "slug": "root-note-homepage",
     "status": "up",
     "uptime": "99.97%",
-    "uptimeDay": "99.45%",
-    "uptimeWeek": "99.92%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 347,
-    "timeDay": 296,
-    "timeWeek": 247,
-    "timeMonth": 271,
+    "timeDay": 323,
+    "timeWeek": 252,
+    "timeMonth": 274,
     "timeYear": 347,
     "dailyMinutesDown": {
       "2026-03-02": 17,
       "2026-04-30": 40,
       "2026-08-10": 16,
-      "2026-10-21": 76,
-      "2026-12-09": 8
+      "2026-10-21": 76
     }
   },
   {
@@ -34,11 +33,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 297,
-    "timeDay": 266,
-    "timeWeek": 221,
-    "timeMonth": 211,
-    "timeYear": 297,
+    "time": 298,
+    "timeDay": 355,
+    "timeWeek": 245,
+    "timeMonth": 215,
+    "timeYear": 298,
     "dailyMinutesDown": {}
   },
   {
@@ -53,9 +52,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.75%",
     "time": 333,
-    "timeDay": 155,
-    "timeWeek": 182,
-    "timeMonth": 181,
+    "timeDay": 172,
+    "timeWeek": 172,
+    "timeMonth": 182,
     "timeYear": 333,
     "dailyMinutesDown": {
       "2026-01-24": 637,
